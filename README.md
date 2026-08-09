@@ -1,6 +1,8 @@
 # FLATLINE HUD
 Welcome to the Mainframe.
 
+![FLATLINE HUD Screenshot](screenshot.gif)
+
 ## Requirements
 Ensure you have the required Python libraries installed in your environment:
 `pip install rich psutil`
